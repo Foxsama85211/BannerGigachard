@@ -1,0 +1,60 @@
+body h1{
+    text-align: center;
+}
+.sidebanner {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 160px;
+    height: 600px;
+    z-index: 999;
+}
+
+.sidebanner a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.sidebanner img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.bannertrai {
+    left: 10px;
+}
+
+.bannerphai {
+    right: 10px;
+}
+.bannertrack{
+    display: flex;
+    flex-direction: column;
+    animation: scrolldown 10s linear infinite;
+}
+.bannerlist{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 12px;
+}
+.bannerlist a {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+@keyframes scrolldown {
+    0% {
+        transform: translateY(-50%);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+@media (max-width: 900px) {
+  .sidebanner {
+    display: none;
+  }
+}
